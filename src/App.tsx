@@ -11,7 +11,6 @@ import Contato from './pages/Contato';
 import Certificados from './pages/Certificados';
 import NotFound from './pages/NotFound';
 import Layout from './components/Layout';
-import Inventory from './pages/Inventory';
 
 const queryClient = new QueryClient();
 
@@ -22,7 +21,6 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/estoque" element={<Inventory />} />
           <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
             <Route path="/servicos" element={<Servicos />} />
